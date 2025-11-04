@@ -2,9 +2,8 @@ import { create } from 'zustand';
 import {
   PracticeSession,
   PracticeText,
-  PracticeStatus,
   CharacterResult,
-} from '@types/index';
+} from '@types';
 import { DEFAULT_STATISTICS } from '@constants/index';
 import { calculateStatistics } from '@utils/statistics';
 import {

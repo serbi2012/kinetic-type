@@ -7,7 +7,7 @@ import { TypingDisplay } from '@components/features/TypingDisplay';
 import { SettingsPanel } from '@components/features/SettingsPanel';
 import { ResultModal } from '@components/features/ResultModal';
 import { SettingsModal } from '@components/features/SettingsModal';
-import { TypingStatistics } from '@types/index';
+import { TypingStatistics } from '@types';
 
 export const Home: React.FC = () => {
   const { session, startPractice, resetPractice, user_input } = usePracticeStore();
@@ -101,7 +101,7 @@ export const Home: React.FC = () => {
     }
 
     const elapsed = Math.floor((Date.now() - session.start_time) / 1000);
-    const correct = session.character_results.filter(r => r.status === 'correct').length;
+    const correct = session.character_results.filter((r) => r.status === 'correct').length;
     const total = session.character_results.length;
     const accuracy = total > 0 ? Math.round((correct / total) * 100) : 0;
     

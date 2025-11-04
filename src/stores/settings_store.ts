@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { AppSettings } from '@types/index';
+import { AppSettings } from '@types';
 import { DEFAULT_SETTINGS } from '@constants/index';
 import { loadSettings, saveSettings } from '@utils/storage';
 import { soundPlayer } from '@utils/sound';

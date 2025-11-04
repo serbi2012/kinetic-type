@@ -57,7 +57,7 @@ export const TypingDisplay: React.FC<TypingDisplayProps> = ({ className = '' }) 
       {/* 제시문 */}
       <div className="mb-1">
         <div className="font-mono text-xl leading-relaxed font-bold">
-          {target_text.split('').map((char, index) => (
+          {target_text.split('').map((char: string, index: number) => (
             <span key={index} className={getCharacterClass(index)}>
               {char}
             </span>

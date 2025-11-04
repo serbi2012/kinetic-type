@@ -1,5 +1,5 @@
 import { STORAGE_KEYS } from '@constants/index';
-import { AppSettings, TypingStatistics } from '@types/index';
+import { AppSettings, TypingStatistics } from '@types';
 
 /**
  * 로컬 스토리지에 데이터 저장

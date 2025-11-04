@@ -1,5 +1,5 @@
 import React from 'react';
-import { TypingStatistics } from '@types/index';
+import { TypingStatistics } from '@types';
 import { getTypingGrade } from '@utils/statistics';
 import { Badge } from '@components/common/Badge';
 

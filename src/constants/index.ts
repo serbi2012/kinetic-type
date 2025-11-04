@@ -1,4 +1,4 @@
-import { PracticeText } from '@types/index';
+import { PracticeText } from '@types';
 
 // 단문 연습 데이터
 export const SHORT_PRACTICE_TEXTS: PracticeText[] = [

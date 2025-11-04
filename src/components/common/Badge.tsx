@@ -5,6 +5,7 @@ interface BadgeProps {
   variant?: 'success' | 'error' | 'warning' | 'info' | 'default';
   size?: 'sm' | 'md' | 'lg';
   className?: string;
+  style?: React.CSSProperties;
 }
 
 export const Badge: React.FC<BadgeProps> = ({
@@ -12,6 +13,7 @@ export const Badge: React.FC<BadgeProps> = ({
   variant = 'default',
   size = 'md',
   className = '',
+  style,
 }) => {
   const variant_styles = {
     success: 'bg-green-100 text-green-800',
@@ -30,6 +32,7 @@ export const Badge: React.FC<BadgeProps> = ({
   return (
     <span
       className={`inline-flex items-center font-medium rounded-full ${variant_styles[variant]} ${size_styles[size]} ${className}`}
+      style={style}
     >
       {children}
     </span>

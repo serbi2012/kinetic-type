@@ -1,5 +1,5 @@
 import React from 'react';
-import { TypingStatistics } from '@types/index';
+import { TypingStatistics } from '@types';
 import { StatisticsDisplay } from './StatisticsDisplay';
 import { Button } from '@components/common/Button';
 

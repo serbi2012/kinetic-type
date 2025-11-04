@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { useSettingsStore } from '@stores/settings_store';
 import { Home } from '@pages/Home';
 

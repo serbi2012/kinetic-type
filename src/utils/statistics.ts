@@ -1,4 +1,4 @@
-import { TypingStatistics, CharacterResult } from '@types/index';
+import { TypingStatistics, CharacterResult } from '@types';
 
 /**
  * WPM (Words Per Minute) 계산
